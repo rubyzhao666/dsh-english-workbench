@@ -1,6 +1,6 @@
-# English Workbench
+# AI原生英语学习台
 
-English Workbench 是「个人英语学习工作台」的 DeepSeek Harness 插件，把工作台里的**本地规则引擎**（`src/lib/engine/`）暴露为 agent 可调用的工具。全部能力本地计算，**零模型调用、零 Token 消耗**。
+AI原生英语学习台 是「AI 原生英语学习工作台」的 DeepSeek Harness 插件：左侧栏有一个完整的英语学习工作台（3D 阅读书架 / 听力与口语训练 / 艾宾浩斯复习），对话里还把工作台的**本地规则引擎**（`src/lib/engine/`）暴露为 5 个 agent 可调用的工具。全部能力本地计算，**零模型调用、零 Token 消耗**。
 
 ## 提供的工具
 
@@ -45,3 +45,10 @@ Plugins > Add plugin > 选择 dsh-plugin/dsh-english-workbench 目录
 ## 发布到插件市场
 
 本仓库推送到 GitHub（`github:rubyzhao666/dsh-english-workbench`），再在你的插件索引里加一条 source 即可；步骤见项目 README。
+
+## 左侧栏工作台
+
+装好并重启一次 DSH 后，左侧栏会出现 **AI原生英语学习台** 入口（黑胶图标）。点击进入，Host 会直接提供工作台单文件页面 `/english-workbench/`：3D 阅读书架（英文名著 / AI 前沿资讯 / 雅思与商务阅读，共 50 篇）、听力与口语训练室、艾宾浩斯复习计划。
+
+- 页面是纯前端（HashRouter + localStorage），不依赖任何外部资源
+- AI 功能（阅读总结 / 听力诊断 / 口语点评 / 多轮陪练）在应用内「设置 → AI 引擎」填自己的 Key 后解锁，消耗自己的 Token；不配 Key 全部本地规则可用

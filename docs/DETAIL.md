@@ -1,6 +1,6 @@
-# English Workbench
+# AI原生英语学习台
 
-English Workbench 把「个人英语学习工作台」的本地规则引擎接进 DeepSeek Harness，提供五个零消耗的工具：
+AI原生英语学习台 把「AI 原生英语学习工作台」接进 DeepSeek Harness：左侧栏提供完整学习台（3D 阅读书架 / 听力口语 / 艾宾浩斯复习），对话里提供五个零消耗的本地工具：
 
 - `english_explain` — 拆解英文长句（成分、连词角色、被动/名词化、主干）
 - `english_quiz` — 从正文生成阅读理解题，带答案、依据、解析
