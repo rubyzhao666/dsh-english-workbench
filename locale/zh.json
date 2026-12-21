@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI原生英语学习台",
+    "description": "本地规则英语工具：长句拆解、阅读理解出题、雅思写作四维评分、商务表达升级。零模型调用、零 Token 消耗。",
+    "detail": "docs/DETAIL.md"
+  }
+}

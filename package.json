@@ -1,0 +1,60 @@
+{
+  "name": "dsh-english-workbench",
+  "version": "0.1.0",
+  "description": "AI原生英语学习台 · DSH 插件：本地规则引擎暴露为工具（长句拆解 / 出理解题 / 雅思写作四维评分 / 商务表达升级），零模型调用、零 Token 消耗。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "english",
+    "learning",
+    "ielts",
+    "business-english"
+  ],
+  "author": "Ruby",
+  "license": "MIT",
+  "homepage": "https://github.com/rubyzhao666/dsh-english-workbench",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.5 <4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rubyzhao666/dsh-english-workbench"
+  }
+}

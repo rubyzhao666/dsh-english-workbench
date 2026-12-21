@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI-Native English Workbench",
+    "description": "Local-rule English tools: sentence breakdown, reading quizzes, IELTS writing scores, and business-expression upgrade. Zero model calls, zero token cost.",
+    "detail": "docs/DETAIL.md"
+  }
+}

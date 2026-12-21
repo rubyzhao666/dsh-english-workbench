@@ -1,0 +1,5 @@
+# AI原生英语学习台 · Host 半边：注册 english_explain / english_quiz / english_writing_score / english_business_upgrade / open_english_workbench 五个工具。
+# 由 package.json 的 dsh.bundle.patch 引入。可在插件配置里填 workbenchUrl（产品界面托管地址）。
+- insert:
+    - id: english-workbench
+      name: 'dsh-english-workbench'
